@@ -1,4 +1,4 @@
-# Sirion (sirion)
+# Sirion
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,97 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-> **Access model: enterprise / contract-gated.** Sirion (SirionLabs) is an
-> AI-native enterprise Contract Lifecycle Management (CLM) platform. There is
-> **no public self-service developer signup and no public pricing**. API access
-> is delivered through Sirion's "Business API & Integrations" program: a tenant
-> administrator provisions an **OAuth 2.0 Client Id and Client Secret**, and the
-> **API reference is available only to authenticated Sirion users**
-> (`docs.sirion.ai` is login-walled; the help guide is reached inside the tenant
-> app via My Account → Resources → Help Guide). Because the reference is gated,
-> the endpoint paths and schemas in this repository are **MODELED** from public
-> product references and honestly flagged as such — they are not copied from an
-> official public reference document.
+Sirion (SirionLabs) is an AI-native enterprise Contract Lifecycle Management (CLM) platform. SirionOne manages the full agreement lifecycle - authoring, negotiation, e-signature, a searchable contract repository, metadata and clause extraction, obligation and performance management, and supplier / counterparty governance. The platform exposes REST "Business API & Integrations" capabilities plus pre-built connectors (Salesforce, SAP Ariba, SAP S/4HANA, DocuSign, iPaaS) and configurable webhooks, secured with OAuth 2.0 client credentials. API access is enterprise / contract-gated - credentials are provisioned per tenant and the API reference is available to authenticated Sirion users. Endpoint paths and schemas in this entry are MODELED from public product references, not copied from a public reference document.
 
-Sirion manages the full agreement lifecycle — authoring, negotiation,
-e-signature, a searchable contract repository, AI metadata and clause
-extraction, obligation and performance management, and supplier / counterparty
-governance. SirionOne is RESTful ("any activity possible in the web application
-is possible via the APIs"), with pre-built connectors (Salesforce, SAP Ariba,
-SAP S/4HANA, DocuSign), iPaaS support, and configurable outbound webhooks that
-deliver event-based, asynchronous notifications.
+**Areas:** Contract Management · Contract Lifecycle Management · Contracts · Artificial Intelligence · Enterprise · Legal · Agreements · Supplier Management · Obligations
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sirion/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sirion/refs/heads/main/apis.yml)
+## Sirion on APIs.io
 
-## What is confirmed vs modeled
+Everything profiled for Sirion is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sirion/](https://apis.io/providers/sirion/)** — or go straight to one of the APIs or properties below.
 
-**Confirmed (public sources):**
-- SirionOne is RESTful; the web application's activities are available via the API.
-- Authentication is **OAuth 2.0 client credentials** (OAuth Client Id + Client Secret) for Sirion B2B APIs, generated under Admin 2.0 → Business API & Integrations (OAuth Client Setup).
-- Configurable **outbound webhooks** with filtering on static and custom single/multi-select fields; event-based, asynchronous processing.
-- Core entities: contracts, contract requests (CDRs), metadata/clauses, obligations, suppliers/counterparties.
-- Pre-built connectors and iPaaS (Salesforce, SAP Ariba, SAP S/4HANA, DocuSign).
+### APIs (6)
 
-**Modeled (not publicly confirmable):**
-- All specific endpoint paths and request/response schemas in `openapi/sirion-openapi.yml`.
-- The OAuth token URL and the per-tenant API host (modeled on the confirmed product domain `sirioncloud.com`).
+- [Sirion Contract Requests API](https://apis.io/apis/sirion/sirion-contract-requests-api/) — Contract Requests (CDRs) that drive intake and authoring (MODELED).
+- [Sirion Contracts API](https://apis.io/apis/sirion/sirion-contracts-api/) — Executed contracts / agreements in the SirionOne repository (MODELED).
+- [Sirion Metadata & Clauses API](https://apis.io/apis/sirion/sirion-metadata-clauses-api/) — Contract metadata fields and AI-extracted clauses (MODELED).
+- [Sirion Obligations API](https://apis.io/apis/sirion/sirion-obligations-api/) — Contractual obligations and performance tracking (MODELED).
+- [Sirion Suppliers API](https://apis.io/apis/sirion/sirion-suppliers-api/) — Suppliers and counterparties linked to contracts (MODELED).
+- [Sirion Webhooks API](https://apis.io/apis/sirion/sirion-webhooks-api/) — Outbound webhook subscriptions for event notifications (MODELED).
 
-## Tags
+### Published properties
 
-- Contract Management
-- Contract Lifecycle Management
-- CLM
-- Contracts
-- AI
-- Enterprise
-- Legal
-- Agreements
-- Supplier Management
-- Obligations
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## Timestamps
+#### Agentic access (1)
 
-- **Created:** 2026-07-12
-- **Modified:** 2026-07-12
+Which operations an agent can call, which act, and which need a human in the loop.
 
-## APIs (MODELED surfaces)
+- [Sirion Agentic Access](https://apis.io/agentic-access/sirion/sirion-agentic-access/)
 
-### Sirion Contracts API
-List, retrieve, create, update, and search executed contracts / agreements in the SirionOne repository. Base host: `https://{tenant}.sirioncloud.com` (modeled).
+#### Collections (7)
 
-### Sirion Contract Requests API
-Create and track Contract Requests (CDRs) that drive intake and authoring workflows. Confirmed conceptually by the SAP Ariba integration (a CDR reaching a workflow stage triggers a Contract Workspace); paths modeled.
+Postman and Open Collection request collections.
 
-### Sirion Metadata & Clauses API
-Read and update contract metadata fields and AI-extracted clauses kept consistent across integrated CRM/ERP systems.
+- [Sirion CLM API (Modeled)](https://apis.io/collections/sirion/open-sirion/)
+- [Sirion CLM API (Modeled) Contract Requests API](https://apis.io/collections/sirion/open-sirion-contract-requests-api/)
+- [Sirion CLM API (Modeled) Contract Requests Contracts API](https://apis.io/collections/sirion/open-sirion-contracts-api/)
+- [Sirion CLM API (Modeled) Contract Requests Metadata & Clauses API](https://apis.io/collections/sirion/open-sirion-metadata-clauses-api/)
+- [Sirion CLM API (Modeled) Contract Requests Obligations API](https://apis.io/collections/sirion/open-sirion-obligations-api/)
+- [Sirion CLM API (Modeled) Contract Requests Suppliers API](https://apis.io/collections/sirion/open-sirion-suppliers-api/)
+- [Sirion CLM API (Modeled) Contract Requests Webhooks API](https://apis.io/collections/sirion/open-sirion-webhooks-api/)
 
-### Sirion Obligations API
-Manage contractual obligations and performance / compliance tracking derived from agreements.
+#### Security (2)
 
-### Sirion Suppliers & Counterparties API
-Manage suppliers and counterparties associated with contracts, synchronized with procurement systems such as SAP Ariba.
+Authentication, trust centre, and vulnerability disclosure.
 
-### Sirion Integrations & Webhooks API
-Configure outbound webhooks and integration flows. Webhook rules support filtering on static and custom single/multi-select fields, delivering event-based, asynchronous notifications (server-to-endpoint HTTP POST, not a client WebSocket).
+- [Sirion Authentication](https://apis.io/security/sirion/sirion-authentication/)
+- [Sirion Domain Security](https://apis.io/security/sirion/sirion-domain-security/)
 
-## Common Properties
+#### Plans and pricing (1)
 
-- [Authentication](authentication/sirion-authentication.yml)
+Published plans, tiers and prices.
+
+- [Sirion Plans Pricing](https://apis.io/plans/sirion/sirion-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sirion Rate Limits](https://apis.io/rate-limits/sirion/sirion-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Sirion Finops](https://apis.io/finops/sirion/sirion-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.sirion.ai)
-- [Documentation](https://docs.sirion.ai) — login-walled
-- [Plans](plans/sirion-plans-pricing.yml)
-- [Rate Limits](rate-limits/sirion-rate-limits.yml)
-- [Fin Ops](finops/sirion-finops.yml)
-- [Domain Security](security/sirion-domain-security.yml)
-- [LinkedIn](https://www.linkedin.com/company/sirionlabs)
+- [Documentation](https://docs.sirion.ai)
 
-## WebSocket review
+## API Evangelist rating
 
-**Does Sirion expose a documented public WebSocket API? No.** Sirion's surface is
-OAuth2 REST plus outbound webhooks (HTTP POST callbacks). No `wss://` endpoint is
-documented in any public Sirion material. See [review.yml](review.yml).
+**Kin Score 25.2** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-## Maintainers
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 42.2 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 22.6 |
+| Access clarity | 5.3 |
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Agent readiness 20.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sirion/](https://apis.io/providers/sirion/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sirion: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sirion/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
