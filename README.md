@@ -91,6 +91,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sirion Agentic Access](https://apis.io/agentic-access/sirion/sirion-agentic-access/)
 
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [Clause](https://apis.io/schemas/sirion/sirion-clause/)
+- [Contract](https://apis.io/schemas/sirion/sirion-contract/)
+- [ContractInput](https://apis.io/schemas/sirion/sirion-contract-input/)
+- [ContractRequest](https://apis.io/schemas/sirion/sirion-contract-request/)
+- [ContractRequestInput](https://apis.io/schemas/sirion/sirion-contract-request-input/)
+- [Metadata](https://apis.io/schemas/sirion/sirion-metadata/)
+- [Obligation](https://apis.io/schemas/sirion/sirion-obligation/)
+- [Supplier](https://apis.io/schemas/sirion/sirion-supplier/)
+- [Webhook](https://apis.io/schemas/sirion/sirion-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sirion Context](https://apis.io/jsonld/sirion/sirion-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -103,12 +123,24 @@ Postman and Open Collection request collections.
 - [Sirion CLM API (Modeled) Contract Requests Suppliers API](https://apis.io/collections/sirion/open-sirion-suppliers-api/)
 - [Sirion CLM API (Modeled) Contract Requests Webhooks API](https://apis.io/collections/sirion/open-sirion-webhooks-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sirion API Rules](https://apis.io/rules/sirion/sirion-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Sirion Authentication](https://apis.io/security/sirion/sirion-authentication/)
 - [Sirion Domain Security](https://apis.io/security/sirion/sirion-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Sirion Scopes](https://apis.io/scopes/sirion/sirion-scopes/)
 
 #### Plans and pricing (1)
 
@@ -133,22 +165,21 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.sirion.ai)
-- [Documentation](https://docs.sirion.ai)
 
 ## API Evangelist rating
 
-**Kin Score 25.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 42.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 46.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 22.6 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 20.8** — agent-aware
+**Agent readiness 26.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -171,8 +202,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sirion/](https://apis.io/providers/sirion/).
 
